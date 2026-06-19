@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Cartões de Fact-Checking</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      margin: 20px;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      max-width: 700px;
+    }
+
+    .card {
+      perspective: 1000px;
+    }
+
+    .inner {
+      position: relative;
+      width: 100%;
+      height: 300px;
+      transition: transform 0.8s;
+      transform-style: preserve-3d;
+      cursor: pointer;
+    }
+
+    .card:hover .inner {
+      transform: rotateY(180deg);
+    }
+
+    .front, .back {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      backface-visibility: hidden;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+      background: white;
+      padding: 15px;
+      box-sizing: border-box;
+    }
+
+    .front img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+
+    .front {
+      font-weight: bold;
+    }
+
+    .back {
+      transform: rotateY(180deg);
+      color: #444;
+    }
+
+    .false {
+      color: red;
+      font-weight: bold;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<h1>Cartões de Checagem de Informações</h1>
+
+<div class="container">
+
+  <!-- CARTÃO 1 -->
+  <div class="card">
+    <div class="inner">
+      
+      <div class="front">
+        <img src="https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=800&q=60" alt="Pix pagamento digital">
+        🃏 “Brasil anuncia o fim do Pix em 2026”
+      </div>
+
+      <div class="back">
+        <span class="false">❌ FALSO</span><br><br>
+        O Pix é um sistema de pagamentos instantâneos criado e mantido pelo Banco Central do Brasil e amplamente usado no país. Não há nenhum anúncio oficial ou plano de encerramento do sistema. Ele continua em expansão com novas funcionalidades.
+      </div>
+
+    </div>
+  </div>
+
+  <!-- CARTÃO 2 -->
+  <div class="card">
+    <div class="inner">
+      
+      <div class="front">
+        <img src="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=800&q=60" alt="Água fervendo">
+        🃏 “Água ferve a 50°C ao nível do mar”
+      </div>
+
+      <div class="back">
+        <span class="false">❌ FALSO</span><br><br>
+        Ao nível do mar, a água ferve aproximadamente a 100°C, não a 50°C. A temperatura de ebulição depende da pressão atmosférica, mas não cai para 50°C em condições normais da Terra.
+      </div>
+
+    </div>
+  </div>
+
+  <!-- CARTÃO 3 (COM IMAGEM ADICIONADA) -->
+  <div class="card">
+    <div class="inner">
+      
+      <div class="front">
+        <img src="https://images.unsplash.com/photo-1520975922284-7f5d4f6c6c6d?auto=format&fit=crop&w=800&q=60" alt="Transporte urbano Curitiba">
+        🃏 “Curitiba inaugura seu primeiro metrô subterrâneo em 2026”
+      </div>
+
+      <div class="back">
+        <span class="false">❌ FALSO</span><br><br>
+        Até o momento, Curitiba não possui sistema de metrô subterrâneo. A cidade é conhecida principalmente por seu sistema de ônibus expresso (BRT), um dos primeiros e mais influentes do mundo.
+      </div>
+
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
